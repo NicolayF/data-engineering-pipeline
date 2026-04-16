@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_weather
+    columns:
+      - name: city
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['London', 'Buenos Aires', 'New York']
+
+      - name: temperature
+        tests:
+          - not_null
+
+      - name: timestamp
+        tests:
+          - not_null
