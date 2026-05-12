@@ -52,6 +52,8 @@ Implemented data validation using dbt tests:
 ---
 
 ## 📁 Project Structure
+
+```
 data-engineering-pipeline/
 │
 ├── src/
@@ -69,7 +71,7 @@ data-engineering-pipeline/
 ├── .env
 ├── .gitignore
 └── README.md
-
+```
 ---
 
 ## ⚙️ Setup
